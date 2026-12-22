@@ -1,0 +1,8 @@
+id,parent,notused,detail
+3,0,0,MATERIALIZE activity
+10,3,216,SCAN transactions USING COVERING INDEX tk
+72,3,0,USE TEMP B-TREE FOR count(DISTINCT)
+79,0,216,SCAN a
+81,0,46,SEARCH c USING INDEX ck (customer_id=?)
+92,0,0,BLOOM FILTER ON t (customer_id=?)
+105,0,47,SEARCH t USING AUTOMATIC COVERING INDEX (customer_id=?) LEFT-JOIN
